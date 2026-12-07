@@ -49,6 +49,12 @@ Sentence selection defaults to a Jaccard overlap threshold that skips near-dupli
 
 For score inspection, `summarize_detailed(...)` returns records with each selected sentence's original `index`, text in `sentence`, and overall `score`. The normal APIs continue to return plain strings.
 
+Try the bundled offline article-summary demo.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/xiaoxu193/PyTeaser?entrypoint=demo.py)
+
 ## Command line
 
 After installation, summarize text or a UTF-8 file:
